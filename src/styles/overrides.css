@@ -1,0 +1,20 @@
+body {
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar .nav-item.dropdown .dropdown-toggle {
+  cursor: pointer;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: var(--bs-primary);
+}
+
+.topbar-icon a {
+  margin-right: 1rem;
+}
